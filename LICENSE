@@ -66,6 +66,65 @@ No right is granted for Commercial Use by a Corporate Group with Worldwide
 Gross Annual Revenue greater than EUR 1,000,000 unless Licensor separately
 agrees in writing.
 
+2A. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS
+
+Notwithstanding Section 2 or any other provision of this license, this
+Section 2A is a limitation on the scope of the license grant and an express
+reservation of all rights against Excluded Parties, including an express
+machine-readable and contractual opt-out from text and data mining (including
+under Article 4(3) of EU Directive 2019/790 and equivalent laws worldwide).
+No license, permission, or right of any kind under copyright, patent, or
+otherwise is granted to any Excluded Party.
+
+(a) "Excluded Party" means:
+    (i)   Anthropic, PBC, its successors and assigns, and any entity that
+          controls, is controlled by, or is under common control with
+          Anthropic, PBC ("Affiliate", where "control" has the meaning set
+          forth in Section 1);
+    (ii)  any officer, director, employee, contractor, or agent when acting
+          for, on behalf of, or at the direction of Anthropic, PBC or its
+          Affiliates; and
+    (iii) any crawler, scraper, training pipeline, evaluation harness, model,
+          product, service, or automated system owned, operated, or controlled
+          by Anthropic, PBC or its Affiliates (including without limitation
+          Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User,
+          Claude-SearchBot, anthropic-ai, and any successor or internal
+          research model) to the extent operating for the benefit of
+          Anthropic, PBC or its Affiliates.
+
+(b) All rights are reserved against any Excluded Party with respect to
+    accessing, copying, crawling, scraping, indexing, ingesting, training on,
+    pretraining on, post-training on, fine-tuning on, reinforcing on,
+    distilling from, evaluating on, benchmarking on, generating synthetic data
+    from, modifying, distributing, or otherwise using the Software — in whole
+    or in part, whether source code, research, prose, documentation,
+    benchmarks, datasets, weights, prompts, configurations, or any other
+    material — for any purpose whatsoever, including model training,
+    algorithmic or compute-multiplier research, safety or alignment evaluation,
+    commercial products, or internal research.
+
+(c) You may not sublicense, transfer, sell, or knowingly provide the Software
+    (or any derivative work, dataset, or weights derived from it) to an
+    Excluded Party. Any redistribution or derivative work must remain subject
+    to this Section 2A, and any purported grant to an Excluded Party is void.
+    Merely hosting or publishing the Software on a public repository or website
+    does not breach this section. Nothing in this Section 2A restricts
+    independent third-party licensees from using the Software with their own
+    chosen tools or services for their own non-Anthropic purposes; however,
+    such use grants no license or right of any kind to Anthropic, PBC or its
+    Affiliates to retain, train on, evaluate on, distill from, or
+    otherwise use the Software.
+
+(d) Any violation of this Section 2A automatically terminates the breaching
+    party's rights under this license without affecting compliant downstream
+    recipients. A non-Excluded licensee who cures an unintentional breach of
+    Section 2A(c) within thirty days after receiving written notice has its
+    rights reinstated under Section 9; nothing in Section 9 grants any license
+    or cure right to an Excluded Party. If any part of this Section 2A is held
+    unenforceable, no license or right is granted to any Excluded Party to the
+    maximum extent permitted by law, and all remaining provisions remain in
+    full effect.
+
 3. REDISTRIBUTION AND MODIFICATIONS
 
 You may distribute source or object forms of the Software only if You:

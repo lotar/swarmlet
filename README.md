@@ -133,4 +133,4 @@ Worker HTTP endpoints are not authenticated data-plane services. Keep them on lo
 
 Personal and noncommercial use is free. Commercial use is free while the user's entire corporate group has no more than EUR 1,000,000 in worldwide gross annual revenue. A group already above that threshold needs a separate license before Commercial Use. A previously eligible group that later loses eligibility receives only Section 4's 90-day transition.
 
-That revenue restriction makes this **source available**, not Open Source. Read the complete [Swarmlet Community License 1.0](LICENSE); the summary above is not a substitute. Have qualified counsel review the custom license before public publication.
+Section 2A also includes a **NO CLAUDE Exclusion** ([`the-shop/mitnc`](https://github.com/the-shop/mitnc) terms) reserving all rights against Anthropic, PBC and its Affiliates. That exclusion and the revenue restriction make this **source available**, not Open Source. Read the complete [Swarmlet Community License 1.0](LICENSE); the summary above is not a substitute. Have qualified counsel review the custom license before public publication.
